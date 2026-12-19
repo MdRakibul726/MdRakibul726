@@ -1,132 +1,72 @@
-<!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6f42c1&height=200&section=header&text=Md%20Rakibul%20Hasan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Vibe%20Coder%20%7C%20Full-Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=18" alt="Md Rakibul Hasan banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6f42c1&height=200&section=header&text=Md%20Rakibul%20Hasan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20Aspiring%20AI%2FML%20Engineer&descAlignY=58&descSize=18" alt="Md Rakibul Hasan: Full-Stack Developer | Aspiring AI/ML Engineer" width="100%" />
 
-<a href="https://github.com/MdRakibul726">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Md+Rakibul+Hasan;A+passionate+Vibe+Coder+from+Bangladesh;Full+Stack+Developer+in+the+making;Undergraduate+student+%26+lifelong+learner" alt="Typing animation" />
-</a>
+**CSE Undergraduate at North South University · Dhaka, Bangladesh**
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=mdrakibul726&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/MdRakibul726?label=Followers&style=flat&logo=github&color=0e75b6" alt="GitHub followers" />
-<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/MdRakibul726&query=$.public_repos&label=Public%20Repos&style=flat&logo=github&color=6f42c1" alt="Public repos" />
+<a href="mailto:rakibulhasan221234@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://x.com/mdrakibul72"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://www.kaggle.com/mdrakibul221"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+<a href="https://www.facebook.com/rakibulhasan1official"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 
 </div>
 
----
+## About Me
 
-## 👨‍💻 About Me
+I build full-stack web applications and work on applied AI, from computer-vision research to AI-powered developer tools. I have also worked on embedded C firmware for STM32 microcontrollers.
 
-- 🔭 Currently working on **[devpulse-ai](https://github.com/MdRakibul726/devpulse-ai)**
-- 🌱 Currently learning **Digital Marketing**
-- 👯 Looking to collaborate on **[Bangla License Plate](https://github.com/Rokib-Hasan-Oli/CSE498R)**
-- 🤝 Looking for help with **[Adaptive-RPS-AI](https://github.com/intiserIqbal/Adaptive-RPS-AI)**
-- 💬 Ask me about **Full Stack Development**
-- ⚡ Fun fact: I'm an **undergraduate student**
+- **Currently building:** [DevPulse AI](https://github.com/MdRakibul726/devpulse-ai), a GitHub analytics and AI career assistant for developers
+- **Researching:** real-time Bangladeshi license plate recognition ([CSE498R](https://github.com/Rokib-Hasan-Oli/CSE498R))
+- **Learning:** digital marketing
+- **Ask me about:** full-stack web development
+- **Open to:** collaborating on web and AI/ML projects
 
----
-
-## 🛠️ Languages & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,react,nodejs,php,py,java,flutter,tailwind&perline=12" alt="Languages and frameworks" />
-<br/>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,pytorch,git,github,figma,ai,ps&perline=8" alt="Databases and tools" />
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<table>
- <!-- ===================== STATS & METRICS ===================== -->
-<div align="center">
-
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=MdRakibul726&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&v=2" alt="GitHub stats" width="100%" />
-      </td>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MdRakibul726&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&v=2" alt="Top languages" width="100%" />
-      </td>
-    </tr>
-  </table>
-
-  <!-- Contribution Streak -->
-  <p align="center">
-    <img src="https://streak-stats.demolab.com/?user=MdRakibul726&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&v=2" alt="GitHub contribution streak" />
-  </p>
-
-  <!-- Contribution Activity Heatmap (Rock-solid, no 402 error) -->
-  <h3>📈 Contribution Activity Graph</h3>
-  <p align="center">
-    <img src="https://ghchart.rshah.org/38bdf8/MdRakibul726" alt="MdRakibul726's Contribution Graph" width="100%" />
-  </p>
-
-  <!-- GitHub Trophies (Working mirror, no 402 error) -->
-  <p align="center">
-    <img src="https://trophy.ryglcloud.net/?username=MdRakibul726&theme=tokyonight&margin-w=4&margin-h=4&no-bg=true" alt="GitHub trophies" />
-  </p>
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
+## Tech Stack
 
 <table>
   <tr>
-    <td>
-      <a href="https://github.com/MdRakibul726/devpulse-ai">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=MdRakibul726&repo=devpulse-ai&theme=tokyonight&hide_border=true" alt="devpulse-ai" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/Rokib-Hasan-Oli/CSE498R">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rokib-Hasan-Oli&repo=CSE498R&theme=tokyonight&hide_border=true" alt="Bangla License Plate (CSE498R)" />
-      </a>
-    </td>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts,php" alt="C, C++, Java, Python, JavaScript, TypeScript, PHP" /></td>
   </tr>
   <tr>
-    <td>
-      <a href="https://github.com/intiserIqbal/Adaptive-RPS-AI">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=intiserIqbal&repo=Adaptive-RPS-AI&theme=tokyonight&hide_border=true" alt="Adaptive-RPS-AI" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/MdRakibul726?tab=repositories">
-        <b>✨ Explore all my repositories →</b>
-      </a>
-    </td>
+    <td><b>Web &amp; Mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,nodejs,flutter" alt="HTML, CSS, React, Next.js, Tailwind CSS, Node.js, Flutter" /></td>
+  </tr>
+  <tr>
+    <td><b>Data &amp; AI</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,mysql,pytorch" alt="MongoDB, MySQL, PyTorch" /></td>
+  </tr>
+  <tr>
+    <td><b>Embedded</b></td>
+    <td>STM32 (Blue Pill) · STM32 HAL · STM32CubeIDE</td>
+  </tr>
+  <tr>
+    <td><b>Tools &amp; Design</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,figma,ai,ps" alt="Git, GitHub, Figma, Adobe Illustrator, Adobe Photoshop" /></td>
   </tr>
 </table>
 
-</div>
+## Featured Projects
 
----
+| Project | Description | Tech |
+|:--|:--|:--|
+| **[DevPulse&nbsp;AI](https://github.com/MdRakibul726/devpulse-ai)** | Next.js platform that turns public GitHub activity into analytics dashboards, repository health audits, AI-generated résumé bullets, and embeddable README cards. | TypeScript, Next.js, Tailwind CSS, Gemini API, Vitest, Playwright |
+| **[village90s](https://github.com/MdRakibul726/village90s)**<br>[Live demo](https://mdrakibul726.github.io/village90s/) | Interactive simulation of a 1990s Bangladeshi village with a day–night cycle, monsoon storms, and fully procedural sound, built as a single standalone HTML file. | JavaScript, Canvas 2D, Web Audio API |
 
-## 🌐 Connect With Me
+## Research & Team Projects
+
+| Project | Description | Tech |
+|:--|:--|:--|
+| **[Bangla License Plate Recognition](https://github.com/Rokib-Hasan-Oli/CSE498R)** | Undergraduate research (CSE498R) on real-time detection and recognition of Bangladeshi license plates. I re-implement and benchmark published methods on the team's 10,623-image dataset; my YOLOv8n plate detectors reach up to 99.0% AP50. | Python, PyTorch, YOLO, Kaggle |
+| **[Adaptive RPS Agent](https://github.com/intiserIqbal/adaptive-rps-agent)** | AI course project (CSE440) comparing frequency-based and Markov opponent models in Rock-Paper-Scissors. I added the adaptation and seed-variability metrics and wrote the experiment protocol. | Python, Streamlit, pytest |
+| **[Smart Fire, Gas & Environment Safety Monitor](https://github.com/MdRakibul726/Smart-Fire-Gas-and-Environment-Safety-Monitoring-System-Using-STM32F103C8T6)** | Real-time multi-sensor safety system on an STM32 Blue Pill, with flame, gas, proximity, and temperature/humidity sensing and prioritized OLED, buzzer, and LED alerts (CSE331L). I fixed sensor, OLED-driver, and CubeMX configuration bugs. | C, STM32 HAL, STM32CubeIDE |
 
 <div align="center">
 
-<a href="mailto:rakibulhasan221234@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://twitter.com/mdrakibul72"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
-<a href="https://kaggle.com/mdrakibul221"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-<a href="https://fb.com/rakibulhasan1official"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<br>
 
-<br/><br/>
+*Thanks for visiting. I'm always happy to connect, so feel free to reach out.*
 
-<i>⭐ If you like what you see, drop a star on my repos. Thanks for stopping by!</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6f42c1,100:0e75b6&height=120&section=footer" alt="Footer wave" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6f42c1,100:0e75b6&height=120&section=footer" alt="" width="100%" />
 
 </div>
